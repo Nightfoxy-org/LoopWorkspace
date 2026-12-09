@@ -241,7 +241,6 @@ jobs:
           /bin/bash -c "$(curl -fsSL \
           https://raw.githubusercontent.com/loopandlearn/lnl-scripts/main/CustomizationSelect.sh)" \
           future_carbs_4h \
-          override_sens \
           2hlollipop \
           meal_days \
           negative_insulin \
